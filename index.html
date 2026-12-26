@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Era Survivor — One-Thumb Action Roguelite Across History</title>
+  <meta name="description" content="Survive every era and chain wild left-to-right card combos. Era Survivor blends one-thumb action survival with Balatro-style synergy chains across Prehistoric Age, Three Kingdoms, and Sacred Graveyard.">
+  <meta name="theme-color" content="#0D0D0C">
+  <link rel="canonical" href="https://erasurvivor.casefilea.com/">
+
+  <!-- Icons -->
+  <link rel="icon" type="image/png" sizes="64x64" href="assets/favicon-64.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
+
+  <!-- Open Graph / Social -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Era Survivor">
+  <meta property="og:title" content="Era Survivor — Survive Every Era. Chain Wild Combos.">
+  <meta property="og:description" content="One-thumb mobile action survival meets left-to-right card synergy chains. Battle through Prehistoric Age, Three Kingdoms, and Sacred Graveyard.">
+  <meta property="og:url" content="https://erasurvivor.casefilea.com/">
+  <meta property="og:image" content="https://erasurvivor.casefilea.com/assets/og-preview.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Era Survivor key art banner featuring heroes across history">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Era Survivor — Survive Every Era. Chain Wild Combos.">
+  <meta name="twitter:description" content="One-thumb mobile action survival meets left-to-right card synergy chains across 3 distinct eras.">
+  <meta name="twitter:image" content="https://erasurvivor.casefilea.com/assets/og-preview.jpg">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles/main.css">
+
+  <!-- Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "VideoGame",
+    "name": "Era Survivor",
+    "url": "https://erasurvivor.casefilea.com/",
+    "image": "https://erasurvivor.casefilea.com/assets/og-preview.jpg",
+    "description": "Mobile one-thumb action roguelite combining Survivor.io combat with left-to-right card synergy chains across Prehistoric Age, Three Kingdoms, and Sacred Graveyard.",
+    "genre": ["Action", "Roguelite", "Survival"],
+    "gamePlatform": "Android",
+    "applicationCategory": "Game",
+    "operatingSystem": "Android",
+    "inLanguage": ["en", "id"],
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD",
+      "availability": "https://schema.org/PreOrder"
+    },
+    "author": {
+      "@type": "Organization",
+      "name": "Case File A",
+      "url": "https://casefilea.com/"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Case File A",
+      "url": "https://casefilea.com/"
+    }
+  }
+  </script>
+</head>
+<body>
+  <header class="site-header" id="top">
+    <div class="container site-header-inner">
+      <a class="brand" href="#top" aria-label="Era Survivor Home">
+        <img class="brand-crest" src="assets/splash_studio_crest.png" alt="Case File A Studio Crest" width="34" height="34">
+        <span class="brand-text">
+          <span class="brand-name">ERA SURVIVOR</span>
+          <span class="brand-sub" data-i18n="brandSub">By Case File A</span>
+        </span>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary Navigation">
+        <ul class="nav-links" id="nav-links">
+          <li><a class="nav-link" href="#combo" data-i18n="navCombo">Combos</a></li>
+          <li><a class="nav-link" href="#eras" data-i18n="navEras">Eras</a></li>
+          <li><a class="nav-link" href="#heroes" data-i18n="navHeroes">Heroes</a></li>
+          <li><a class="nav-link" href="/privacy/" data-i18n="navPrivacy">Privacy</a></li>
+          <li>
+            <a class="nav-link nav-link-ext" href="https://casefilea.com/" target="_blank" rel="noopener noreferrer">
+              <span>casefilea.com</span>
+              <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" width="12" height="12" aria-hidden="true">
+                <path d="M5 11L11 5M11 5H6.5M11 5V9.5"/>
+              </svg>
+            </a>
+          </li>
+        </ul>
+
+        <div class="header-actions">
+          <div class="lang-switch" role="group" aria-label="Language switch">
+            <button class="lang-btn is-active" type="button" data-lang="en" aria-pressed="true">EN</button>
+            <button class="lang-btn" type="button" data-lang="id" aria-pressed="false">ID</button>
+          </div>
+          <button class="menu-toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Toggle navigation menu">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" width="20" height="20" aria-hidden="true">
+              <path d="M4 7h16M4 12h16M4 17h16"/>
+            </svg>
+          </button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO SECTION -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="hero-kicker">
+            <span class="mono-index" data-i18n="heroKicker">CASE FILE // 06 &middot; ONE-THUMB ACTION ROGUELITE</span>
+          </div>
+
+          <h1 class="hero-title" data-i18n="heroTitle">Survive Every Era. Chain Wild Combos.</h1>
+
+          <p class="hero-subtitle" data-i18n="heroSubtitle">
+            Survivor.io one-thumb survival collides with Balatro-style left-to-right synergy chains across 3 distinct eras. Outlast the 4:30 boss, brace for the 5:00 Apex Extinction, and turn five skill slots into an unstoppable cascade.
+          </p>
+
+          <div class="hero-ctas">
+            <a class="btn btn-primary" href="mailto:support@casefilea.com?subject=Era%20Survivor%20Closed%20Beta%20Tester">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                <path d="M4 6h16v12H4z"/>
+                <path d="M4 7l8 6 8-6"/>
+              </svg>
+              <span data-i18n="ctaBeta">Join Closed Beta</span>
+            </a>
+
+            <span class="btn btn-status" role="status">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                <path d="M6 4l14 8-14 8V4z"/>
+              </svg>
+              <span data-i18n="ctaPlaySoon">Google Play &mdash; Coming Soon</span>
+            </span>
+
+            <a class="btn btn-ghost" href="#eras" data-i18n="ctaExplore">Explore Eras</a>
+          </div>
+
+          <div class="hero-specs" aria-label="Game Specifications">
+            <div class="spec-item">
+              <div class="spec-value">3</div>
+              <div class="spec-label" data-i18n="specEras">Playable Eras</div>
+            </div>
+            <div class="spec-item">
+              <div class="spec-value">4</div>
+              <div class="spec-label" data-i18n="specHeroes">Heroes</div>
+            </div>
+            <div class="spec-item">
+              <div class="spec-value">31+</div>
+              <div class="spec-label" data-i18n="specSynergies">Synergies</div>
+            </div>
+            <div class="spec-item">
+              <div class="spec-value" data-i18n="specOfflineVal">Offline</div>
+              <div class="spec-label" data-i18n="specOffline">Offline-First</div>
+            </div>
+          </div>
+        </div>
+
+        <figure class="hero-exhibit">
+          <div class="exhibit-frame">
+            <div class="exhibit-viewport">
+              <img class="exhibit-art" src="assets/splash_key_art.webp" alt="Era Survivor key art showing warriors and creatures emerging from a golden temporal rift" width="720" height="1280" fetchpriority="high">
+              <div class="exhibit-scrim" aria-hidden="true"></div>
+              <img class="exhibit-logo" src="assets/logo_era_survivor.png" alt="Era Survivor" width="680" height="210">
+              <div class="exhibit-stamp">
+                <span class="mono-meta" style="color: #F4F0E8;" data-i18n="exhibitPort">PORTRAIT 9:16 &middot; ANDROID</span>
+                <span class="mono-meta" style="color: #F5DFB0;" data-i18n="exhibitVer">BUILD 2026</span>
+              </div>
+            </div>
+          </div>
+          <figcaption class="exhibit-caption">
+            <span data-i18n="exhibitCaption">EXHIBIT 01 // TEMPORAL RIFT KEY ART</span>
+            <span class="exhibit-caption-tag" data-i18n="exhibitTag">DOSSIER OPEN</span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- INTERACTIVE LEFT-TO-RIGHT COMBO CHAIN DEMO -->
+    <section class="section combo-section reveal" id="combo">
+      <div class="container">
+        <div class="section-header">
+          <span class="mono-index" data-i18n="comboKicker">EXHIBIT 02 // SYNERGY ENGINE</span>
+          <h2 class="section-title" data-i18n="comboTitle">Five Slots. Left to Right. Escalating Chaos.</h2>
+          <p class="section-lead" data-i18n="comboLead">
+            Every run locks your hero's signature weapon into Slot 1. Draft four more skills around it—each slot reads and amplifies the slot to its left, turning a single swing into a lightning-fed chain reaction.
+          </p>
+        </div>
+
+        <div class="combo-toolbar">
+          <div class="build-tabs" role="tablist" aria-label="Combo build presets">
+            <button class="build-tab is-active" type="button" role="tab" aria-selected="true" data-build="prehistoric" id="tab-build-prehistoric" data-i18n="buildPrehistoric">Prehistoric Thunder</button>
+            <button class="build-tab" type="button" role="tab" aria-selected="false" data-build="three_kingdoms" id="tab-build-tk" data-i18n="buildTK">Three Kingdoms Gale</button>
+            <button class="build-tab" type="button" role="tab" aria-selected="false" data-build="graveyard" id="tab-build-graveyard" data-i18n="buildGraveyard">Nusantara Blood Curse</button>
+          </div>
+
+          <button class="btn btn-primary" type="button" id="run-chain-btn">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+              <path d="M5 3l14 9-14 9V3z"/>
+            </svg>
+            <span data-i18n="btnRunChain">Run Chain</span>
+          </button>
+        </div>
+
+        <div class="combo-stage">
+          <div class="combo-readout">
+            <div class="combo-readout-left">
+              <h3 class="combo-build-title" id="combo-build-title">Prehistoric Thunder</h3>
+              <p class="combo-build-desc" id="combo-build-desc">A wide front slash sparks chain lightning, erupts magma on kill, ramps damage with a power boost, and fires the boost a second time.</p>
+            </div>
+            <div class="combo-meter" aria-live="polite">
+              <div class="combo-meter-label" data-i18n="comboMultLabel">Chain Multiplier</div>
+              <div class="combo-meter-value" id="combo-mult-value">x1.0</div>
+            </div>
+          </div>
+
+          <div class="combo-strip" id="combo-strip" aria-label="Five slot combo sequence">
+            <!-- Populated by scripts/main.js -->
+          </div>
+
+          <div class="combo-log" aria-live="polite">
+            <p class="combo-log-text" id="combo-log-text">Press "Run Chain" to step through how Slots 1 &rarr; 5 fire in order.</p>
+            <span class="combo-log-note" data-i18n="comboNote">Lv.1 &rarr; Lv.5 &rarr; Evolution</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- INTERACTIVE 3 ERAS SHOWCASE -->
+    <section class="section reveal" id="eras">
+      <div class="container">
+        <div class="section-header">
+          <span class="mono-index" data-i18n="erasKicker">EXHIBIT 03 // FIELD DOSSIERS</span>
+          <h2 class="section-title" data-i18n="erasTitle">Three Distinct Eras. No Recycled Arenas.</h2>
+          <p class="section-lead" data-i18n="erasLead">
+            Each chapter is an infinite open-world map with its own terrain hazards, horde schedule, destructible props, and bespoke boss formation. No invisible walls—only living pressure.
+          </p>
+        </div>
+
+        <div class="era-tabs" role="tablist" aria-label="Playable eras">
+          <button class="era-tab is-active" type="button" role="tab" aria-selected="true" data-era="prehistoric" id="tab-era-prehistoric">
+            <span class="era-tab-num">01 // CHAPTER I</span>
+            <span class="era-tab-name" data-i18n="eraNamePrehistoric">Prehistoric Age</span>
+          </button>
+          <button class="era-tab" type="button" role="tab" aria-selected="false" data-era="three_kingdoms" id="tab-era-tk">
+            <span class="era-tab-num">02 // CHAPTER II</span>
+            <span class="era-tab-name" data-i18n="eraNameTK">Three Kingdoms</span>
+          </button>
+          <button class="era-tab" type="button" role="tab" aria-selected="false" data-era="graveyard" id="tab-era-graveyard">
+            <span class="era-tab-num">03 // CHAPTER III</span>
+            <span class="era-tab-name" data-i18n="eraNameGraveyard">Sacred Graveyard</span>
+          </button>
+        </div>
+
+        <article class="era-dossier" aria-live="polite">
+          <div class="era-media">
+            <img id="era-image" src="assets/era_prehistoric.webp" alt="Prehistoric Age volcanic arena artwork" width="680" height="340">
+            <div class="era-media-overlay">
+              <span class="era-media-code" id="era-code">CH.01 // VOLCANIC PLAINS</span>
+              <span class="mono-meta" style="color: #F4F0E8;" id="era-tag">INFINITE MAP</span>
+            </div>
+          </div>
+
+          <div class="era-body">
+            <div>
+              <span class="mono-index" id="era-subindex">CASE FILE // ERA 01</span>
+              <h3 class="era-heading" id="era-heading">Prehistoric Age</h3>
+              <p class="era-summary" id="era-summary">
+                Ochre volcanic ash, giant ribcage fossils, and slowing tar pits surround roaming raptor packs and Pterodactyl V-formations. Break dino egg nests for meat, XP magnets, and area bombs.
+              </p>
+              <ul class="era-facts" id="era-facts">
+                <!-- Populated by scripts/main.js -->
+              </ul>
+            </div>
+
+            <div class="era-timers">
+              <div class="era-timer-box">
+                <div class="era-timer-time">4:30</div>
+                <div class="era-timer-label" id="era-boss-label">Final Boss &mdash; Alpha T-Rex</div>
+              </div>
+              <div class="era-timer-box era-timer-box--danger">
+                <div class="era-timer-time">5:00</div>
+                <div class="era-timer-label" data-i18n="eraExtinctionLabel">Hard Deadline &mdash; Apex Extinction</div>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- PLAYABLE HEROES ROSTER -->
+    <section class="section heroes-section reveal" id="heroes">
+      <div class="container">
+        <div class="section-header">
+          <span class="mono-index" data-i18n="heroesKicker">EXHIBIT 04 // ROSTER</span>
+          <h2 class="section-title" data-i18n="heroesTitle">Four Heroes. Four Exclusive Signature Weapons.</h2>
+          <p class="section-lead" data-i18n="heroesLead">
+            Every hero starts at 0:00 with a weapon no other hero can draft. Unlock historical fighters with earned Gold alone, or grab special heroes with Chrono Crystals or a single optional purchase.
+          </p>
+        </div>
+
+        <div class="heroes-grid">
+          <!-- Hero 1: Caveman -->
+          <article class="hero-card">
+            <div class="hero-portrait-wrap">
+              <span class="hero-index">01</span>
+              <span class="hero-tier" data-i18n="tierStarter">STARTER</span>
+              <img class="hero-portrait" src="assets/caveman.png" alt="Caveman hero sprite wielding a stone axe" width="128" height="128" loading="lazy">
+            </div>
+            <div class="hero-info">
+              <h3 class="hero-name" data-i18n="h1Name">Caveman</h3>
+              <div class="hero-weapon" data-i18n="h1Weapon">Stone Axe &rarr; Primal Thunder Axe</div>
+              <p class="hero-bio" data-i18n="h1Bio">Balanced brawler whose heavy axe grows from a front slash into a 360&deg; thunder-lit cleave.</p>
+            </div>
+            <div class="hero-unlock" data-i18n="h1Unlock"><strong>Starter Hero</strong> &middot; Free at install</div>
+          </article>
+
+          <!-- Hero 2: Lu Bu -->
+          <article class="hero-card">
+            <div class="hero-portrait-wrap">
+              <span class="hero-index">02</span>
+              <span class="hero-tier" data-i18n="tierHistorical">HISTORICAL</span>
+              <img class="hero-portrait" src="assets/lubu_char.png" alt="Lu Bu hero sprite with Sky Piercer halberd" width="256" height="256" loading="lazy">
+            </div>
+            <div class="hero-info">
+              <h3 class="hero-name" data-i18n="h2Name">Lu Bu</h3>
+              <div class="hero-weapon" data-i18n="h2Weapon">Sky Piercer &rarr; Red Dragon Halberd</div>
+              <p class="hero-bio" data-i18n="h2Bio">Relentless vanguard piercing dense formations with long-reach halberd thrusts and rear crescent arcs.</p>
+            </div>
+            <div class="hero-unlock" data-i18n="h2Unlock"><strong>Unlock with Gold</strong> &middot; 10,000 Coins</div>
+          </article>
+
+          <!-- Hero 3: Pocong -->
+          <article class="hero-card">
+            <div class="hero-portrait-wrap">
+              <span class="hero-index">03</span>
+              <span class="hero-tier" data-i18n="tierSpecial">SPECIAL</span>
+              <img class="hero-portrait" src="assets/pocong_char.png" alt="Pocong hero sprite in white burial shroud" width="256" height="256" loading="lazy">
+            </div>
+            <div class="hero-info">
+              <h3 class="hero-name" data-i18n="h3Name">Pocong</h3>
+              <div class="hero-weapon" data-i18n="h3Weapon">Shroud Hop-Slam &rarr; Eclipse Hopper</div>
+              <p class="hero-bio" data-i18n="h3Bio">Hops straight into the swarm and lands with a ghostly 360&deg; shockwave that scatters surrounding foes.</p>
+            </div>
+            <div class="hero-unlock" data-i18n="h3Unlock"><strong>Crystals or $0.99</strong> &middot; 3,500 &#10022;</div>
+          </article>
+
+          <!-- Hero 4: Kuntilanak -->
+          <article class="hero-card hero-card--bundle">
+            <div class="hero-portrait-wrap">
+              <span class="hero-index">04</span>
+              <span class="hero-tier" data-i18n="tierBundle">HERO + MAP</span>
+              <img class="hero-portrait" src="assets/kuntilanak_char.png" alt="Kuntilanak floating phantom hero sprite" width="256" height="256" loading="lazy">
+            </div>
+            <div class="hero-info">
+              <h3 class="hero-name" data-i18n="h4Name">Kuntilanak</h3>
+              <div class="hero-weapon" data-i18n="h4Weapon">Banshee Crescent &rarr; Crimson Banshee</div>
+              <p class="hero-bio" data-i18n="h4Bio">Swift floating phantom firing homing spectral crescents and a full spirit lash around herself.</p>
+            </div>
+            <div class="hero-unlock" data-i18n="h4Unlock"><strong>Hero + Map Bundle</strong> &middot; 5,500 &#10022; or $1.99</div>
+          </article>
+        </div>
+
+        <figure class="graphic-strip">
+          <img src="assets/feature_graphic.webp" alt="Era Survivor official feature artwork showcasing multiple eras" width="1024" height="500" loading="lazy">
+        </figure>
+      </div>
+    </section>
+
+    <!-- STUDIO & SUPPORT BAND -->
+    <section class="section studio-band reveal" id="studio">
+      <div class="container">
+        <div class="studio-panel">
+          <img class="studio-crest" src="assets/splash_studio_crest.png" alt="Case File A Studio Crest" width="96" height="96" loading="lazy">
+
+          <div>
+            <span class="mono-index" data-i18n="studioKicker">STUDIO &amp; SUPPORT</span>
+            <h2 class="studio-title" data-i18n="studioTitle">Crafted by Case File A</h2>
+            <p class="studio-copy" data-i18n="studioCopy">
+              Independent game studio crafting sharp, atmospheric mobile experiences with fair free-to-play pacing, offline-first playability, and bilingual English &amp; Bahasa Indonesia support from day one. Questions, bug reports, or closed-beta feedback? Reach us directly.
+            </p>
+          </div>
+
+          <div class="studio-actions">
+            <a class="btn btn-primary" href="mailto:support@casefilea.com?subject=Era%20Survivor%20Support">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                <path d="M4 6h16v12H4z"/>
+                <path d="M4 7l8 6 8-6"/>
+              </svg>
+              <span>support@casefilea.com</span>
+            </a>
+            <a class="btn btn-secondary" href="https://casefilea.com/" target="_blank" rel="noopener noreferrer">
+              <span data-i18n="studioVisit">Visit casefilea.com</span>
+              <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                <path d="M5 11L11 5M11 5H6.5M11 5V9.5"/>
+              </svg>
+            </a>
+            <a class="btn btn-ghost" href="/privacy/" data-i18n="studioPrivacy">Privacy Policy</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a class="brand" href="#top">
+            <img class="brand-crest" src="assets/splash_studio_crest.png" alt="Case File A" width="34" height="34">
+            <span class="brand-text">
+              <span class="brand-name">ERA SURVIVOR</span>
+              <span class="brand-sub">Case File A</span>
+            </span>
+          </a>
+          <p class="footer-brand-copy" data-i18n="footerCopy">
+            One-thumb action survival meets left-to-right combo chains. Built for portrait mobile play in English and Bahasa Indonesia.
+          </p>
+        </div>
+
+        <div class="footer-links">
+          <div>
+            <h3 class="footer-col-title" data-i18n="footerColGame">Game</h3>
+            <ul class="footer-list">
+              <li><a href="#combo" data-i18n="navCombo">Combos</a></li>
+              <li><a href="#eras" data-i18n="navEras">Eras</a></li>
+              <li><a href="#heroes" data-i18n="navHeroes">Heroes</a></li>
+            </ul>
+          </div>
+          <div>
+            <h3 class="footer-col-title" data-i18n="footerColLegal">Legal &amp; Studio</h3>
+            <ul class="footer-list">
+              <li><a href="/privacy/" data-i18n="navPrivacy">Privacy Policy</a></li>
+              <li><a href="mailto:support@casefilea.com">support@casefilea.com</a></li>
+              <li><a href="https://casefilea.com/" target="_blank" rel="noopener noreferrer">casefilea.com &#8599;</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; 2026 Case File A. <span data-i18n="footerRights">All rights reserved.</span></span>
+        <span data-i18n="footerTag">ERASURVIVOR.CASEFILEA.COM</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="scripts/main.js" defer></script>
+</body>
+</html>
