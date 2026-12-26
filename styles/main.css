@@ -885,8 +885,8 @@ button {
 .era-media {
   position: relative;
   background-color: #090908;
-  aspect-ratio: 3 / 2;
-  min-height: 360px;
+  min-height: 400px;
+  height: 100%;
 }
 
 .era-media img {
@@ -1513,6 +1513,7 @@ button {
 @media (max-width: 960px) {
   .era-media {
     min-height: 0;
+    height: auto;
     aspect-ratio: 3 / 2;
   }
 }
