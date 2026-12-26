@@ -104,12 +104,25 @@
     }
     .policy-brand:hover { color: var(--parchment); }
     .policy-brand-mark {
-      width: 28px;
-      height: 28px;
-      border-radius: 6px;
-      border: 1px solid var(--border-hairline);
-      object-fit: cover;
-      background: var(--bg-card);
+      width: 34px;
+      height: 34px;
+      border-radius: 4px;
+      object-fit: contain;
+      border: 0;
+      background: transparent;
+      flex-shrink: 0;
+    }
+    .policy-brand-text {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.08;
+    }
+    .policy-brand-sub {
+      font-size: 10px;
+      font-weight: 400;
+      color: var(--text-muted);
+      letter-spacing: 0.12em;
+      margin-top: 2px;
     }
     .policy-header-nav {
       display: flex;
@@ -471,6 +484,11 @@
       font-size: 13px;
       color: var(--text-muted);
     }
+    .policy-footer-brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+    }
     .policy-footer-links {
       display: flex;
       flex-wrap: wrap;
@@ -542,8 +560,11 @@
   <header class="site-header policy-header">
     <div class="container-policy policy-header-inner">
       <a class="policy-brand" href="../" aria-label="Back to Era Survivor Home">
-        <img class="policy-brand-mark" src="../assets/splash_studio_crest.png" alt="Case File A Crest" onerror="this.style.display='none'">
-        <span>Era Survivor</span>
+        <img class="policy-brand-mark" src="../assets/splash_studio_crest.png" alt="Case File A Crest" width="34" height="34" onerror="this.style.display='none'">
+        <span class="policy-brand-text">
+          <span>ERA SURVIVOR</span>
+          <span class="policy-brand-sub">By Case File A</span>
+        </span>
       </a>
 
       <nav class="policy-header-nav" aria-label="Policy Navigation">
@@ -944,7 +965,10 @@
 
   <footer class="site-footer policy-footer">
     <div class="container-policy policy-footer-inner">
-      <div>© 2026 Case File A — Era Survivor</div>
+      <div class="policy-footer-brand">
+        <img class="policy-brand-mark" src="../assets/splash_studio_crest.png" alt="Case File A" width="34" height="34" loading="lazy">
+        <span>© 2026 Case File A — Era Survivor</span>
+      </div>
       <div class="policy-footer-links">
         <a href="../">
           <span data-lang-block="en">Home</span>
