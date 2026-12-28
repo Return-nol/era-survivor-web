@@ -15,15 +15,17 @@
       heroKicker: "CASE FILE // 06 · ONE-THUMB ACTION ROGUELITE",
       heroTitle: "Survive Every Era. Chain Wild Combos.",
       heroSubtitle:
-        "Survivor.io one-thumb survival collides with Balatro-style left-to-right synergy chains across 3 distinct eras. Outlast the 4:30 boss, brace for the 5:00 Apex Extinction, and turn five skill slots into an unstoppable cascade.",
-      ctaBeta: "Join Closed Beta",
-      ctaPlaySoon: "Google Play — Coming Soon",
+        "One-thumb horde survival meets Balatro-style left-to-right synergy chains in tight 5-minute offline runs. Draft five skill slots in order, beat the 4:30 boss, and survive 5:00 Apex Extinction.",
+      ctaBeta: "Join Android Closed Beta",
+      ctaPlaySoon: "Google Play — Closed Testing",
       ctaExplore: "Explore Eras",
+      heroTrust:
+        "Free Android Closed Beta · Offline-first · Fair F2P (100% opt-in rewarded ads, no forced pop-ups)",
       specEras: "Playable Eras",
       specHeroes: "Heroes",
       specSynergies: "Synergies",
       specOfflineVal: "Offline",
-      specOffline: "Offline-First",
+      specOffline: "Play Anywhere",
       exhibitPort: "PORTRAIT 9:16 · ANDROID",
       exhibitVer: "BUILD 2026",
       exhibitCaption: "EXHIBIT 01 // TEMPORAL RIFT KEY ART",
@@ -31,7 +33,7 @@
       comboKicker: "EXHIBIT 02 // SYNERGY ENGINE",
       comboTitle: "Five Slots. Left to Right. Escalating Chaos.",
       comboLead:
-        "Every run locks your hero's signature weapon into Slot 1. Draft four more skills around it—each slot reads and amplifies the slot to its left, turning a single swing into a lightning-fed chain reaction.",
+        "Every run locks your hero's signature weapon into Slot 1. Draft four more skills beside it: each slot reads and amplifies the slot to its left, turning a single swing into a full-screen chain reaction.",
       buildPrehistoric: "Prehistoric Thunder",
       buildTK: "Three Kingdoms Gale",
       buildGraveyard: "Nusantara Blood Curse",
@@ -43,7 +45,7 @@
       erasKicker: "EXHIBIT 03 // FIELD DOSSIERS",
       erasTitle: "Three Distinct Eras. No Recycled Arenas.",
       erasLead:
-        "Each chapter is an infinite open-world map with its own terrain hazards, horde schedule, destructible props, and bespoke boss formation. No invisible walls—only living pressure.",
+        "Each chapter is an infinite open-world map with its own terrain hazards, horde schedule, destructible props, and bespoke boss formation. No invisible walls, only nonstop pressure.",
       eraNamePrehistoric: "Prehistoric Age",
       eraNameTK: "Three Kingdoms",
       eraNameGraveyard: "Sacred Graveyard",
@@ -51,7 +53,7 @@
       heroesKicker: "EXHIBIT 04 // ROSTER",
       heroesTitle: "Four Heroes. Four Exclusive Signature Weapons.",
       heroesLead:
-        "Every hero starts at 0:00 with a weapon no other hero can draft. Unlock historical fighters with earned Gold alone, or grab special heroes with Chrono Crystals or a single optional purchase.",
+        "Every hero starts at 0:00 with an exclusive signature weapon. Earn historical fighters with in-game Gold, and unlock special Nusantara heroes through Chrono Crystals or a single optional purchase.",
       tierStarter: "STARTER",
       tierHistorical: "HISTORICAL",
       tierSpecial: "SPECIAL",
@@ -73,13 +75,13 @@
       h4Bio: "Swift floating phantom firing homing spectral crescents and a full spirit lash around herself.",
       h4Unlock: "<strong>Hero + Map Bundle</strong> · 5,500 ✦ or $1.99",
       studioKicker: "STUDIO & SUPPORT",
-      studioTitle: "Crafted by Case File A",
+      studioTitle: "Built Solo at Case File A",
       studioCopy:
-        "Independent game studio crafting sharp, atmospheric mobile experiences with fair free-to-play pacing, offline-first playability, and bilingual English & Bahasa Indonesia support from day one. Questions, bug reports, or closed-beta feedback? Reach us directly.",
+        "Era Survivor is built solo at Case File A around three promises: offline-first play, fair free-to-play pacing with 100% opt-in rewarded ads, and day-one English & Bahasa Indonesia support. Want to join Android Closed Beta, report a bug, or share balancing feedback? Reach out directly.",
       studioVisit: "Visit casefilea.com",
       studioPrivacy: "Privacy Policy",
       footerCopy:
-        "One-thumb action survival meets left-to-right combo chains. Built for portrait mobile play in English and Bahasa Indonesia.",
+        "One-thumb offline action roguelite with left-to-right 5-slot skill synergy chains. Built for portrait Android play in English and Bahasa Indonesia.",
       footerColGame: "Game",
       footerColLegal: "Legal & Studio",
       footerRights: "All rights reserved.",
@@ -92,46 +94,48 @@
       navEras: "Era",
       navHeroes: "Hero",
       navPrivacy: "Privasi",
-      heroKicker: "BERKAS KASUS // 06 · ACTION ROGUELITE SATU JEMPOL",
+      heroKicker: "CASE FILE // 06 · ACTION ROGUELITE SATU JEMPOL",
       heroTitle: "Bertahan Tiap Era. Rangkai Kombo Liar.",
       heroSubtitle:
-        "Aksi bertahan hidup satu jempol ala Survivor.io bertemu rantai sinergi kiri-ke-kanan ala Balatro di 3 era berbeda. Kalahkan boss menit 4:30, hadapi batas keras 5:00 Apex Extinction, dan ubah lima slot skill menjadi ledakan berantai.",
-      ctaBeta: "Gabung Closed Beta",
-      ctaPlaySoon: "Google Play — Segera Hadir",
+        "Action roguelite satu jempol ala Survivor.io dipadu rantai kombo 5-slot kiri-ke-kanan ala Balatro dalam ronde cepat 5 menit yang bisa dimainkan offline. Susun urutan skill, kalahkan boss menit 4:30, dan bertahan sebelum 5:00 Apex Extinction.",
+      ctaBeta: "Ikut Closed Beta Android",
+      ctaPlaySoon: "Google Play — Closed Testing",
       ctaExplore: "Jelajahi Era",
+      heroTrust:
+        "Closed Beta Android gratis · Bisa main offline · Fair F2P (iklan 100% opsional, tanpa pop-up paksa)",
       specEras: "Era Dimainkan",
       specHeroes: "Hero",
       specSynergies: "Sinergi",
       specOfflineVal: "Offline",
-      specOffline: "Utamakan Offline",
+      specOffline: "Tanpa Kuota",
       exhibitPort: "POTRET 9:16 · ANDROID",
-      exhibitVer: "RILIS 2026",
-      exhibitCaption: "EKSHIBIT 01 // KEY ART RETAKAN WAKTU",
-      exhibitTag: "BERKAS DIBUKA",
-      comboKicker: "EKSHIBIT 02 // MESIN SINERGI",
+      exhibitVer: "BUILD 2026",
+      exhibitCaption: "EXHIBIT 01 // KEY ART RETAKAN WAKTU",
+      exhibitTag: "DOSSIER TERBUKA",
+      comboKicker: "EXHIBIT 02 // MESIN SINERGI",
       comboTitle: "Lima Slot. Kiri ke Kanan. Reaksi Berantai.",
       comboLead:
-        "Setiap run mengunci senjata khas hero di Slot 1. Pilih empat skill tambahan di sebelahnya—tiap slot membaca dan melipatgandakan efek slot di kirinya hingga satu ayunan memicu badai penuh.",
+        "Di tiap run, senjata khas hero langsung terkunci di Slot 1. Pilih empat skill tambahan di kanannya: tiap slot membaca dan melipatgandakan efek slot di kirinya, jadi satu ayunan bisa memicu reaksi berantai satu layar penuh.",
       buildPrehistoric: "Petir Zaman Purba",
       buildTK: "Badai Tiga Kerajaan",
       buildGraveyard: "Kutukan Darah Nusantara",
-      btnRunChain: "Jalankan Rantai",
+      btnRunChain: "Coba Rantai Kombo",
       btnRunning: "Merangkai...",
       comboMultLabel: "Pengali Rantai",
       comboNote: "Lv.1 → Lv.5 → Evolusi",
-      comboIdleLog: 'Tekan "Jalankan Rantai" untuk melihat urutan aktif Slot 1 → 5.',
-      erasKicker: "EKSHIBIT 03 // ARSIP MEDAN",
+      comboIdleLog: 'Tekan "Coba Rantai Kombo" untuk melihat urutan aktif Slot 1 → 5.',
+      erasKicker: "EXHIBIT 03 // ARSIP ERA",
       erasTitle: "Tiga Era Berbeda. Tanpa Arena Daur Ulang.",
       erasLead:
-        "Setiap chapter adalah peta open-world tak terbatas dengan rintangan medan, jadwal horde, objek yang bisa dihancurkan, dan formasi boss unik. Tanpa tembok tak terlihat—hanya tekanan musuh nyata.",
+        "Setiap chapter punya peta open-world tanpa batas dengan rintangan medan, jadwal horde, objek yang bisa dihancurkan, dan formasi boss sendiri. Tanpa tembok tak terlihat, musuh terus mengepung dari segala arah.",
       eraNamePrehistoric: "Zaman Purba",
       eraNameTK: "Tiga Kerajaan",
       eraNameGraveyard: "Kuburan Keramat",
-      eraExtinctionLabel: "Batas Keras — Apex Extinction",
-      heroesKicker: "EKSHIBIT 04 // DAFTAR HERO",
+      eraExtinctionLabel: "Batas Waktu — Apex Extinction",
+      heroesKicker: "EXHIBIT 04 // DAFTAR HERO",
       heroesTitle: "Empat Hero. Empat Senjata Khas Eksklusif.",
       heroesLead:
-        "Setiap hero mulai sejak 0:00 dengan senjata khas yang tak bisa diambil hero lain. Buka petarung sejarah murni pakai Gold, atau miliki hero spesial lewat Chrono Crystals maupun opsi beli ringan.",
+        "Tiap hero mulai di 0:00 dengan senjata khas eksklusif. Hero sejarah bisa dibuka murni pakai Gold dari bermain, sedangkan hero Nusantara spesial bisa dibuka lewat Chrono Crystals atau pembelian opsional satu kali.",
       tierStarter: "PEMULA",
       tierHistorical: "SEJARAH",
       tierSpecial: "SPESIAL",
@@ -142,7 +146,7 @@
       h1Unlock: "<strong>Hero Pemula</strong> · Gratis sejak awal",
       h2Name: "Lu Bu",
       h2Weapon: "Tombak Langit → Halberd Naga Merah",
-      h2Bio: "Garda depan tanpa henti yang menembus barisan musuh dengan tusukan jauh dan sabit belakang.",
+      h2Bio: "Petarung garis depan yang menembus kerumunan musuh lewat tusukan tombak jarak jauh dan tebasan belakang.",
       h2Unlock: "<strong>Buka dengan Gold</strong> · 10.000 Koin",
       h3Name: "Pocong",
       h3Weapon: "Lompat-Hantam Kafan → Pelompat Gerhana",
@@ -153,13 +157,13 @@
       h4Bio: "Sosok melayang gesit yang menembakkan sabit spektral pelacak dan cambuk roh ke segala arah.",
       h4Unlock: "<strong>Paket Hero + Map</strong> · 5.500 ✦ / Rp 29.000",
       studioKicker: "STUDIO & DUKUNGAN",
-      studioTitle: "Dibuat oleh Case File A",
+      studioTitle: "Dibangun Solo di Case File A",
       studioCopy:
-        "Studio game independen yang merancang pengalaman mobile tajam dan atmosferik dengan ritme free-to-play adil, fokus offline-first, serta dukungan penuh Bahasa Inggris & Bahasa Indonesia. Punya pertanyaan atau laporan bug? Hubungi kami langsung.",
+        "Era Survivor aku bangun sebagai solo developer di bawah Case File A dengan tiga janji sederhana: bisa dimainkan offline, ritme free-to-play adil (iklan 100% opsional, tanpa pop-up paksa), dan dukungan Bahasa Indonesia serta Inggris sejak hari pertama. Mau ikut Closed Beta Android, lapor bug, atau kasih masukan soal balancing? Kirim email langsung ke aku.",
       studioVisit: "Kunjungi casefilea.com",
       studioPrivacy: "Kebijakan Privasi",
       footerCopy:
-        "Aksi bertahan hidup satu jempol bertemu kombo berantai kiri-ke-kanan. Dirancang untuk layar potret mobile dalam Bahasa Inggris dan Bahasa Indonesia.",
+        "Action roguelite satu jempol dengan rantai kombo 5-slot kiri-ke-kanan. Dirancang untuk layar potret Android dalam Bahasa Indonesia dan Inggris.",
       footerColGame: "Game",
       footerColLegal: "Legal & Studio",
       footerRights: "Hak cipta dilindungi.",
@@ -252,7 +256,7 @@
         {
           role: { en: "Repeat Left", id: "Ulangi Kiri" },
           name: { en: "War Banner", id: "Panji Perang" },
-          effect: { en: "Copies and recasts the card on its left.", id: "Menyalin dan memicu ulang kartu di kirinya." },
+          effect: { en: "Copies and recasts the skill on its left.", id: "Menyalin dan memicu ulang skill di kirinya." },
           mult: 5.7,
           echoTarget: 3,
           stepLabel: { en: "Slot 5 · War Banner recasts Slot 4 for x5.7 peak!", id: "Slot 5 · Panji Perang mengulang Slot 4 ke puncak x5.7!" }
@@ -315,7 +319,7 @@
       },
       code: { en: "CH.01 // VOLCANIC PLAINS", id: "CH.01 // DATARAN VULKANIK" },
       tag: { en: "INFINITE MAP", id: "PETA TAK TERBATAS" },
-      subindex: { en: "CASE FILE // ERA 01", id: "BERKAS KASUS // ERA 01" },
+      subindex: { en: "CASE FILE // ERA 01", id: "CASE FILE // ERA 01" },
       heading: { en: "Prehistoric Age", id: "Zaman Purba" },
       summary: {
         en: "Ochre volcanic ash, giant ribcage fossils, and slowing tar pits surround roaming raptor packs and Pterodactyl V-formations. Break dino egg nests for meat, XP magnets, and area bombs.",
@@ -330,7 +334,7 @@
         id: [
           "Kolam tar memperlambat langkah di tengah partikel abu dan bara vulkanik.",
           "Tiga gelombang Dino Horde menerjang pada menit 0:55, 2:15, dan 3:45.",
-          "Pada 4:30, 16 Triceratops Guard membentuk Living Ring yang bisa dijebol DPS tinggi."
+          "Di menit 4:30, 16 Triceratops Guard membentuk lingkaran hidup yang bisa dijebol dengan DPS tinggi."
         ]
       },
       bossLabel: { en: "Final Boss — Alpha T-Rex", id: "Boss Akhir — Alpha T-Rex" }
@@ -343,7 +347,7 @@
       },
       code: { en: "CH.02 // WARLORDS COURTYARD", id: "CH.02 // BENTENG TIGA KERAJAAN" },
       tag: { en: "INFINITE MAP", id: "PETA TAK TERBATAS" },
-      subindex: { en: "CASE FILE // ERA 02", id: "BERKAS KASUS // ERA 02" },
+      subindex: { en: "CASE FILE // ERA 02", id: "CASE FILE // ERA 02" },
       heading: { en: "Three Kingdoms", id: "Tiga Kerajaan" },
       summary: {
         en: "Low fortified courtyards, burning war banners, and disciplined shield brutes test your positioning. Shatter ancient urns for emergency healing and carve through escalating imperial squads.",
@@ -353,12 +357,12 @@
         en: [
           "Low courtyard walls funnel militia, scouts, and heavy shield brutes.",
           "War banners rally nearby elites with distinct telegraph cues.",
-          "Unique imperial boss arena culminates in the Shadow Emperor showdown."
+          "Unique imperial boss arena culminates in the Warlord Tyrant showdown."
         ],
         id: [
           "Dinding benteng rendah mengarahkan milisi, pengintai, dan pasukan perisai berat.",
           "Panji perang mengumpulkan musuh elite dengan tanda serangan yang jelas.",
-          "Formasi arena boss unik yang berujung pada duel Kaisar Bayangan."
+          "Formasi arena boss unik yang berujung pada duel Panglima Tirani."
         ]
       },
       bossLabel: { en: "Final Boss — Warlord Tyrant", id: "Boss Akhir — Panglima Tirani" }
@@ -371,7 +375,7 @@
       },
       code: { en: "CH.03 // NUSANTARA FOLKLORE", id: "CH.03 // MISTIS NUSANTARA" },
       tag: { en: "HERO + MAP BUNDLE", id: "PAKET HERO + MAP" },
-      subindex: { en: "CASE FILE // ERA 03", id: "BERKAS KASUS // ERA 03" },
+      subindex: { en: "CASE FILE // ERA 03", id: "CASE FILE // ERA 03" },
       heading: { en: "Sacred Graveyard", id: "Kuburan Keramat" },
       summary: {
         en: "Drifting cursed mist, flickering incense orbs, and weathered tombstones set the stage for Nusantara's nocturnal spirits. Survive the four-pattern Dukun Altar ritual at the climax.",
@@ -381,16 +385,21 @@
         en: [
           "Cursed mist blankets moonlit paths packed with agile nocturnal spirits.",
           "Dukun Phase 2 resurrects ritual altars with clear visual telegraphs.",
-          "Included with Kuntilanak in the Tier 3 Hero + Map bundle (or Chrono Crystals)."
+          "Included with Kuntilanak in the Hero + Map bundle (or unlocked with Chrono Crystals)."
         ],
         id: [
           "Kabut kutukan menyelimuti jalur malam yang dipenuhi roh lincah.",
-          "Fase 2 Dukun membangkitkan ulang altar ritual dengan telegraph yang terbaca.",
-          "Tersedia bersama Kuntilanak dalam paket Hero + Map (atau Chrono Crystals)."
+          "Di Fase 2, Dukun Agung membangkitkan altar ritual dengan tanda serangan yang jelas terbaca.",
+          "Tersedia bersama Kuntilanak dalam paket Hero + Map (atau dibuka lewat Chrono Crystals)."
         ]
       },
       bossLabel: { en: "Final Boss — Dukun Agung", id: "Boss Akhir — Dukun Agung" }
     }
+  };
+
+  const BETA_MAILTO = {
+    en: "mailto:support@casefilea.com?subject=Era%20Survivor%20Android%20Closed%20Beta&body=Hi%20Albertus%2C%0A%0AI'd%20like%20to%20join%20the%20Era%20Survivor%20Android%20Closed%20Beta.%0AGoogle%20Play%20Gmail%3A%20%0ADevice%20Model%3A%20",
+    id: "mailto:support@casefilea.com?subject=Closed%20Beta%20Android%20Era%20Survivor&body=Halo%20Albertus%2C%0A%0AAku%20mau%20ikut%20Closed%20Beta%20Android%20Era%20Survivor.%0AGmail%20Google%20Play%3A%20%0ATipe%20HP%20Android%3A%20"
   };
 
   let currentLang = "en";
@@ -412,6 +421,9 @@
     } catch (_) {
       // Ignore storage access errors
     }
+    if (navigator.language && navigator.language.toLowerCase().startsWith("id")) {
+      return "id";
+    }
     return "en";
   }
 
@@ -430,6 +442,11 @@
         }
       }
     });
+
+    const betaLink = $("#cta-beta-link");
+    if (betaLink && BETA_MAILTO[lang]) {
+      betaLink.href = BETA_MAILTO[lang];
+    }
 
     $$(".lang-btn").forEach((btn) => {
       const active = btn.getAttribute("data-lang") === lang;
