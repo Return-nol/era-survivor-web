@@ -451,7 +451,16 @@ button {
   display: flex;
   flex-wrap: wrap;
   gap: 12px;
-  margin-bottom: 36px;
+  margin-bottom: 14px;
+}
+
+.hero-trust {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  line-height: 1.5;
+  letter-spacing: 0.04em;
+  color: var(--ink-muted);
+  margin: 0 0 28px;
 }
 
 .hero-specs {
