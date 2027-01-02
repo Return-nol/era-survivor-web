@@ -834,8 +834,8 @@ button {
    ========================= */
 .era-tabs {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 12px;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 10px;
   margin-bottom: 24px;
 }
 
@@ -845,7 +845,7 @@ button {
   background-color: var(--surface);
   border: 1px solid var(--line);
   border-radius: var(--radius-sm);
-  padding: 16px 18px;
+  padding: 14px 14px;
   color: var(--ink-2);
   transition: border-color 0.25s var(--ease), background-color 0.25s var(--ease), color 0.25s var(--ease);
 }
@@ -863,8 +863,8 @@ button {
 
 .era-tab-num {
   font-family: var(--font-mono);
-  font-size: 0.65rem;
-  letter-spacing: 0.14em;
+  font-size: 0.62rem;
+  letter-spacing: 0.12em;
   text-transform: uppercase;
   color: var(--crimson);
   display: block;
@@ -877,8 +877,9 @@ button {
 
 .era-tab-name {
   font-family: var(--font-serif);
-  font-size: 1.15rem;
+  font-size: 1.02rem;
   font-weight: 700;
+  line-height: 1.2;
   display: block;
 }
 
@@ -1520,6 +1521,10 @@ button {
 }
 
 @media (max-width: 960px) {
+  .era-tabs {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
   .era-media {
     min-height: 0;
     height: auto;

@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Era Survivor — One-Thumb Action Roguelite Across History</title>
-  <meta name="description" content="Survive every era in tight 5-minute offline runs. Era Survivor blends one-thumb action survival with Balatro-style left-to-right 5-slot skill synergy chains across Prehistoric Age, Three Kingdoms, and Sacred Graveyard.">
+  <meta name="description" content="Survive every era in tight 5-minute offline runs. Era Survivor blends one-thumb action survival with Balatro-style left-to-right 5-slot skill synergy chains across 5 distinct eras and 7 playable heroes.">
   <meta name="theme-color" content="#0D0D0C">
   <link rel="canonical" href="https://erasurvivor.casefilea.com/">
 
@@ -16,7 +16,7 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Era Survivor">
   <meta property="og:title" content="Era Survivor — Survive Every Era. Chain Wild Combos.">
-  <meta property="og:description" content="One-thumb offline action roguelite with left-to-right 5-slot skill synergy chains across Prehistoric Age, Three Kingdoms, and Sacred Graveyard.">
+  <meta property="og:description" content="One-thumb offline action roguelite with left-to-right 5-slot skill synergy chains across Prehistoric Age, Three Kingdoms, Royal Observatory, Sacred Graveyard, and Rush Hour Street.">
   <meta property="og:url" content="https://erasurvivor.casefilea.com/">
   <meta property="og:image" content="https://erasurvivor.casefilea.com/assets/og-preview.jpg">
   <meta property="og:image:width" content="1200">
@@ -26,7 +26,7 @@
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Era Survivor — Survive Every Era. Chain Wild Combos.">
-  <meta name="twitter:description" content="One-thumb offline action roguelite with left-to-right 5-slot skill synergy chains across 3 distinct eras.">
+  <meta name="twitter:description" content="One-thumb offline action roguelite with left-to-right 5-slot skill synergy chains across 5 distinct eras and 7 playable heroes.">
   <meta name="twitter:image" content="https://erasurvivor.casefilea.com/assets/og-preview.jpg">
 
   <!-- Google Fonts -->
@@ -44,7 +44,7 @@
     "name": "Era Survivor",
     "url": "https://erasurvivor.casefilea.com/",
     "image": "https://erasurvivor.casefilea.com/assets/og-preview.jpg",
-    "description": "Mobile one-thumb offline-first action roguelite combining Survivor.io horde survival with left-to-right 5-slot skill synergy chains across Prehistoric Age, Three Kingdoms, and Sacred Graveyard.",
+    "description": "Mobile one-thumb offline-first action roguelite combining Survivor.io horde survival with left-to-right 5-slot skill synergy chains across Prehistoric Age, Three Kingdoms, Royal Observatory, Sacred Graveyard, and Rush Hour Street.",
     "genre": ["Action", "Roguelite", "Survival"],
     "gamePlatform": "Android",
     "applicationCategory": "Game",
@@ -123,7 +123,7 @@
           <h1 class="hero-title" data-i18n="heroTitle">Survive Every Era. Chain Wild Combos.</h1>
 
           <p class="hero-subtitle" data-i18n="heroSubtitle">
-            One-thumb horde survival meets Balatro-style left-to-right synergy chains in tight 5-minute offline runs. Draft five skill slots in order, beat the 4:30 boss, and survive 5:00 Apex Extinction.
+            One-thumb horde survival meets Balatro-style left-to-right synergy chains in tight 5-minute offline runs across 5 distinct eras. Draft five skill slots in order, beat the 4:30 boss, and survive 5:00 Apex Extinction.
           </p>
 
           <div class="hero-ctas">
@@ -151,15 +151,15 @@
 
           <div class="hero-specs" aria-label="Game Specifications">
             <div class="spec-item">
-              <div class="spec-value">3</div>
+              <div class="spec-value">5</div>
               <div class="spec-label" data-i18n="specEras">Playable Eras</div>
             </div>
             <div class="spec-item">
-              <div class="spec-value">4</div>
+              <div class="spec-value">7</div>
               <div class="spec-label" data-i18n="specHeroes">Heroes</div>
             </div>
             <div class="spec-item">
-              <div class="spec-value">31+</div>
+              <div class="spec-value">52+</div>
               <div class="spec-label" data-i18n="specSynergies">Synergies</div>
             </div>
             <div class="spec-item">
@@ -177,7 +177,7 @@
               <img class="exhibit-logo" src="assets/logo_era_survivor.png" alt="Era Survivor" width="680" height="210">
               <div class="exhibit-stamp">
                 <span class="mono-meta" style="color: #F4F0E8;" data-i18n="exhibitPort">PORTRAIT 9:16 &middot; ANDROID</span>
-                <span class="mono-meta" style="color: #F5DFB0;" data-i18n="exhibitVer">BUILD 2026</span>
+                <span class="mono-meta" style="color: #F5DFB0;" data-i18n="exhibitVer">v1.1 &middot; 2027</span>
               </div>
             </div>
           </div>
@@ -204,7 +204,9 @@
           <div class="build-tabs" role="tablist" aria-label="Combo build presets">
             <button class="build-tab is-active" type="button" role="tab" aria-selected="true" data-build="prehistoric" id="tab-build-prehistoric" data-i18n="buildPrehistoric">Prehistoric Thunder</button>
             <button class="build-tab" type="button" role="tab" aria-selected="false" data-build="three_kingdoms" id="tab-build-tk" data-i18n="buildTK">Three Kingdoms Gale</button>
+            <button class="build-tab" type="button" role="tab" aria-selected="false" data-build="observatory" id="tab-build-observatory" data-i18n="buildObservatory">Newton's Orbital Cascade</button>
             <button class="build-tab" type="button" role="tab" aria-selected="false" data-build="graveyard" id="tab-build-graveyard" data-i18n="buildGraveyard">Nusantara Blood Curse</button>
+            <button class="build-tab" type="button" role="tab" aria-selected="false" data-build="rush_hour" id="tab-build-rush" data-i18n="buildRushHour">Rush Hour Turbo Chaos</button>
           </div>
 
           <button class="btn btn-primary" type="button" id="run-chain-btn">
@@ -239,12 +241,12 @@
       </div>
     </section>
 
-    <!-- INTERACTIVE 3 ERAS SHOWCASE -->
+    <!-- INTERACTIVE 5 ERAS SHOWCASE -->
     <section class="section reveal" id="eras">
       <div class="container">
         <div class="section-header">
           <span class="mono-index" data-i18n="erasKicker">EXHIBIT 03 // FIELD DOSSIERS</span>
-          <h2 class="section-title" data-i18n="erasTitle">Three Distinct Eras. No Recycled Arenas.</h2>
+          <h2 class="section-title" data-i18n="erasTitle">Five Distinct Eras. No Recycled Arenas.</h2>
           <p class="section-lead" data-i18n="erasLead">
             Each chapter is an infinite open-world map with its own terrain hazards, horde schedule, destructible props, and bespoke boss formation. No invisible walls, only nonstop pressure.
           </p>
@@ -259,9 +261,17 @@
             <span class="era-tab-num">02 // CHAPTER II</span>
             <span class="era-tab-name" data-i18n="eraNameTK">Three Kingdoms</span>
           </button>
-          <button class="era-tab" type="button" role="tab" aria-selected="false" data-era="graveyard" id="tab-era-graveyard">
+          <button class="era-tab" type="button" role="tab" aria-selected="false" data-era="observatory" id="tab-era-observatory">
             <span class="era-tab-num">03 // CHAPTER III</span>
+            <span class="era-tab-name" data-i18n="eraNameObservatory">Royal Observatory</span>
+          </button>
+          <button class="era-tab" type="button" role="tab" aria-selected="false" data-era="graveyard" id="tab-era-graveyard">
+            <span class="era-tab-num">04 // SPECIAL I</span>
             <span class="era-tab-name" data-i18n="eraNameGraveyard">Sacred Graveyard</span>
+          </button>
+          <button class="era-tab" type="button" role="tab" aria-selected="false" data-era="rush_hour" id="tab-era-rush">
+            <span class="era-tab-num">05 // SPECIAL II</span>
+            <span class="era-tab-name" data-i18n="eraNameRushHour">Rush Hour Street</span>
           </button>
         </div>
 
@@ -306,9 +316,9 @@
       <div class="container">
         <div class="section-header">
           <span class="mono-index" data-i18n="heroesKicker">EXHIBIT 04 // ROSTER</span>
-          <h2 class="section-title" data-i18n="heroesTitle">Four Heroes. Four Exclusive Signature Weapons.</h2>
+          <h2 class="section-title" data-i18n="heroesTitle">Seven Heroes. Seven Exclusive Signature Weapons.</h2>
           <p class="section-lead" data-i18n="heroesLead">
-            Every hero starts at 0:00 with an exclusive signature weapon. Earn historical fighters with in-game Gold, and unlock special Nusantara heroes through Chrono Crystals or a single optional purchase.
+            Every hero starts at 0:00 with an exclusive signature weapon. Earn historical fighters with in-game Gold, and unlock special heroes through Chrono Crystals or a single optional purchase.
           </p>
         </div>
 
@@ -343,10 +353,25 @@
             <div class="hero-unlock" data-i18n="h2Unlock"><strong>Unlock with Gold</strong> &middot; 10,000 Coins</div>
           </article>
 
-          <!-- Hero 3: Pocong -->
+          <!-- Hero 3: Isaac Newton -->
           <article class="hero-card">
             <div class="hero-portrait-wrap">
               <span class="hero-index">03</span>
+              <span class="hero-tier" data-i18n="tierHistorical">HISTORICAL</span>
+              <img class="hero-portrait" src="assets/newton_char.png" alt="Isaac Newton hero sprite holding a glowing gravity apple" width="256" height="256" loading="lazy">
+            </div>
+            <div class="hero-info">
+              <h3 class="hero-name" data-i18n="h5Name">Isaac Newton</h3>
+              <div class="hero-weapon" data-i18n="h5Weapon">Gravity Apple &rarr; Supernova Orchard</div>
+              <p class="hero-bio" data-i18n="h5Bio">Lobs gravity apples that burst into miniature black-hole wells, pulling hordes together for chained prism strikes.</p>
+            </div>
+            <div class="hero-unlock" data-i18n="h5Unlock"><strong>Unlock with Gold</strong> &middot; 15,000 Coins</div>
+          </article>
+
+          <!-- Hero 4: Pocong -->
+          <article class="hero-card">
+            <div class="hero-portrait-wrap">
+              <span class="hero-index">04</span>
               <span class="hero-tier" data-i18n="tierSpecial">SPECIAL</span>
               <img class="hero-portrait" src="assets/pocong_char.png" alt="Pocong hero sprite in white burial shroud" width="256" height="256" loading="lazy">
             </div>
@@ -358,10 +383,10 @@
             <div class="hero-unlock" data-i18n="h3Unlock"><strong>Crystals or $0.99</strong> &middot; 3,500 &#10022;</div>
           </article>
 
-          <!-- Hero 4: Kuntilanak -->
+          <!-- Hero 5: Kuntilanak -->
           <article class="hero-card hero-card--bundle">
             <div class="hero-portrait-wrap">
-              <span class="hero-index">04</span>
+              <span class="hero-index">05</span>
               <span class="hero-tier" data-i18n="tierBundle">HERO + MAP</span>
               <img class="hero-portrait" src="assets/kuntilanak_char.png" alt="Kuntilanak floating phantom hero sprite" width="256" height="256" loading="lazy">
             </div>
@@ -371,6 +396,36 @@
               <p class="hero-bio" data-i18n="h4Bio">Swift floating phantom firing homing spectral crescents and a full spirit lash around herself.</p>
             </div>
             <div class="hero-unlock" data-i18n="h4Unlock"><strong>Hero + Map Bundle</strong> &middot; 5,500 &#10022; or $1.99</div>
+          </article>
+
+          <!-- Hero 6: Express Courier -->
+          <article class="hero-card">
+            <div class="hero-portrait-wrap">
+              <span class="hero-index">06</span>
+              <span class="hero-tier" data-i18n="tierSpecial">SPECIAL</span>
+              <img class="hero-portrait" src="assets/courier_char.png" alt="Express Courier hero sprite carrying COD parcels" width="256" height="256" loading="lazy">
+            </div>
+            <div class="hero-info">
+              <h3 class="hero-name" data-i18n="h6Name">Express Courier</h3>
+              <div class="hero-weapon" data-i18n="h6Weapon">COD Parcel &rarr; Priority Express Drop</div>
+              <p class="hero-bio" data-i18n="h6Bio">Hurls heavy cash-on-delivery boxes that bounce between enemies and shatter into coin-earning shockwaves.</p>
+            </div>
+            <div class="hero-unlock" data-i18n="h6Unlock"><strong>Crystals or $0.99</strong> &middot; 3,500 &#10022;</div>
+          </article>
+
+          <!-- Hero 7: Turbo Rider / Abang Ojol -->
+          <article class="hero-card hero-card--bundle">
+            <div class="hero-portrait-wrap">
+              <span class="hero-index">07</span>
+              <span class="hero-tier" data-i18n="tierBundle">HERO + MAP</span>
+              <img class="hero-portrait" src="assets/ojol_char.png" alt="Turbo Rider hero sprite in green jacket on a roaring scooter" width="256" height="256" loading="lazy">
+            </div>
+            <div class="hero-info">
+              <h3 class="hero-name" data-i18n="h7Name">Turbo Rider</h3>
+              <div class="hero-weapon" data-i18n="h7Weapon">Turbo Exhaust &rarr; Afterburner Gatling</div>
+              <p class="hero-bio" data-i18n="h7Bio">Kites rush-hour mobs while blasting rear exhaust flames, evolving into a rapid gatling barrage with explosive tail rockets.</p>
+            </div>
+            <div class="hero-unlock" data-i18n="h7Unlock"><strong>Hero + Map Bundle</strong> &middot; 5,500 &#10022; or $1.99</div>
           </article>
         </div>
 
@@ -452,7 +507,7 @@
       </div>
 
       <div class="footer-bottom">
-        <span>&copy; 2026 Case File A. <span data-i18n="footerRights">All rights reserved.</span></span>
+        <span>&copy; 2027 Case File A. <span data-i18n="footerRights">All rights reserved.</span></span>
         <span data-i18n="footerTag">ERASURVIVOR.CASEFILEA.COM</span>
       </div>
     </div>
